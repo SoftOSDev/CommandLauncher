@@ -1,0 +1,21 @@
+# depslib dependency file v1.0
+1767336650 source:c:\users\hua\documents\program\c++\commandlauncher\commandlauncher\main.cpp
+	<bits/stdc++.h>
+	<windows.h>
+	"check.h"
+	"banner.h"
+
+1767333685 c:\users\hua\documents\program\c++\commandlauncher\commandlauncher\check.h
+
+1767333551 c:\users\hua\documents\program\c++\commandlauncher\commandlauncher\banner.h
+
+1767336650 source:c:\users\hua\documents\program\cpp\commandlauncher\commandlauncher\main.cpp
+	<bits/stdc++.h>
+	<windows.h>
+	"check.h"
+	"banner.h"
+
+1767333685 c:\users\hua\documents\program\cpp\commandlauncher\commandlauncher\check.h
+
+1767333551 c:\users\hua\documents\program\cpp\commandlauncher\commandlauncher\banner.h
+
